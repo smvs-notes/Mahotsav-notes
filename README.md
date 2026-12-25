@@ -8,5 +8,6 @@ Day-wise notes from SMVS Shri Hari Sankalp Mahotsav 2026.
 | Day 2 | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-2-Notes-Gujarati.pdf?raw=true) | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-2-Notes-English.pdf?raw=true) |
 | Day 3 | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-3-Notes-Gujarati.pdf?raw=true) | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-3-Notes-English.pdf?raw=true) |
 | Day 4 | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-4-Notes-Gujarati.pdf?raw=true) | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-4-Notes-English.pdf?raw=true) |
+| Day 5 | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-5-Notes-Gujarati.pdf?raw=true) | [Download PDF](pdf/SMVS-Mahotsav-2026-Day-5-Notes-English.pdf?raw=true) |
 
 A devotee's personal notes, not an official SMVS publication. Official website: [smvs.org](https://www.smvs.org)
